@@ -1,0 +1,21 @@
+# Datos operativos y evidencias reales (CRÍTICO: no subir a GitHub)
+data/
+*.db
+*.db-wal
+*.db-shm
+storage/
+evidencias/
+backups/
+
+# Entornos virtuales y cachés de Python / Windows
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+Thumbs.db
+desktop.ini
+
+# Secretos, credenciales o configuraciones locales
+.env
+*.local.json
