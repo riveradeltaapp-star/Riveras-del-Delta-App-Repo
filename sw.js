@@ -1,9 +1,8 @@
-const CACHE_NAME = 'zarpes-pwa-v1';
+const CACHE_NAME = 'zarpes-pwa-v2';
 
 const STATIC_ASSETS = [
   './',
   './index.html',
-  './Index_4.html',
   './manifest.json',
   './assets/icon-192.png',
   './assets/icon-512.png',
