@@ -1,4 +1,4 @@
-const CACHE_NAME = 'zarpes-pwa-v2';
+const CACHE_NAME = 'zarpes-pwa-v2.01';
 
 const STATIC_ASSETS = [
   './',
