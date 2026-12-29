@@ -4,9 +4,9 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, user-scalable=no">
   <title>Riveras del Delta C.A.</title>
-  <link rel="icon" type="image/png" sizes="192x192" href="./assets/icon-192.png">
-  <link rel="icon" type="image/png" sizes="512x512" href="./assets/icon-512.png">
-  <link rel="apple-touch-icon" href="./assets/icon-192.png">
+  <link rel="icon" type="image/png" sizes="192x192" href="https://riveradeltaapp-star.github.io/Riveras-del-Delta-App-Repo/assets/icon-192.png">
+  <link rel="icon" type="image/png" sizes="512x512" href="https://riveradeltaapp-star.github.io/Riveras-del-Delta-App-Repo/assets/icon-512.png">
+  <link rel="apple-touch-icon" href="https://riveradeltaapp-star.github.io/Riveras-del-Delta-App-Repo/assets/icon-192.png">
   <style>
     :root {
       --primary: #E85D04;
@@ -18,12 +18,11 @@
     * { box-sizing: border-box; font-family: system-ui, -apple-system, sans-serif; }
     body { margin: 0; background: var(--bg); color: var(--text); padding-bottom: 24px; position: relative; min-height: 100vh; }
 
-    /* Fondo alusivo a los caños y riberas del Bajo Delta (baja opacidad) */
     body::before {
       content: "";
       position: fixed;
       inset: 0;
-      background-image: url('./assets/assetsmanamoder.jpg');
+      background-image: url('https://riveradeltaapp-star.github.io/Riveras-del-Delta-App-Repo/assets/assetsmanamoder.jpg');
       background-size: cover;
       background-position: center;
       background-repeat: no-repeat;
@@ -43,7 +42,7 @@
       padding: 4px 10px; display: flex; align-items: center; justify-content: center;
       border: 2px solid var(--primary);
     }
-    .logo-slot img { max-height: 40px; max-width: 140px; object-fit: contain; display: none; }
+    .logo-slot img { max-height: 40px; max-width: 140px; object-fit: contain; display: block; }
     .logo-fallback { font-weight: 900; font-size: 0.95rem; color: var(--primary); letter-spacing: 0.5px; }
     .brand { display: flex; flex-direction: column; }
     .brand strong { font-size: 1.08rem; color: #fff; }
@@ -54,45 +53,28 @@
       font-size: 0.7rem; padding: 5px 10px; border-radius: 99px; font-weight: 600; white-space: nowrap;
     }
 
-    /* Cintillo animado inferior del header */
     .marquee-ribbon {
-      width: 100%;
-      overflow: hidden;
-      background: rgba(2, 35, 38, 0.96);
-      border-bottom: 1px solid rgba(232, 93, 4, 0.35);
-      padding: 4px 0;
-      position: relative;
-      z-index: 99;
+      width: 100%; overflow: hidden; background: rgba(2, 35, 38, 0.96);
+      border-bottom: 1px solid rgba(232, 93, 4, 0.35); padding: 4px 0; position: relative; z-index: 99;
     }
     .marquee-track {
-      display: inline-block;
-      white-space: nowrap;
-      padding-left: 100%;
-      color: var(--primary);
-      font-size: 0.72rem;
-      font-weight: 700;
-      letter-spacing: 1.4px;
-      text-transform: uppercase;
-      animation: shalomjairMarquee 30s linear infinite;
-      cursor: default;
-      user-select: none;
+      display: inline-block; white-space: nowrap; padding-left: 100%; color: var(--primary);
+      font-size: 0.72rem; font-weight: 700; letter-spacing: 1.4px; text-transform: uppercase;
+      animation: shalomjairMarquee 30s linear infinite; cursor: default; user-select: none;
     }
-    .marquee-track:hover {
-      animation-play-state: paused;
-    }
+    .marquee-track:hover { animation-play-state: paused; }
     @keyframes shalomjairMarquee {
       0% { transform: translateX(0); }
       100% { transform: translateX(-100%); }
     }
 
-    .container, footer { position: relative; z-index: 1; }
-    .container { max-width: 640px; margin: 14px auto; padding: 0 14px; }
+    .container, footer { position: relative; z-index: 1; max-width: 1120px; }
+    .container { margin: 14px auto; padding: 0 14px; }
 
     .kpi-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 10px; margin-bottom: 12px; }
     .kpi {
       background: rgba(255, 255, 255, 0.94); border-radius: 10px; padding: 12px 14px;
       box-shadow: 0 2px 8px rgba(2, 35, 38, 0.08); border-left: 4px solid var(--dark);
-      backdrop-filter: blur(2px);
     }
     .kpi.ruta { border-left-color: var(--primary); }
     .kpi small { display: block; font-size: 0.72rem; text-transform: uppercase; color: #5C6B6C; font-weight: 700; }
@@ -108,7 +90,6 @@
     .card {
       background: rgba(255, 255, 255, 0.96); border-radius: 12px; padding: 18px;
       box-shadow: 0 2px 10px rgba(2, 35, 38, 0.08); margin-bottom: 14px; border-top: 3px solid var(--dark);
-      backdrop-filter: blur(2px);
     }
     .card h2 { margin: 0 0 14px 0; font-size: 0.95rem; color: var(--dark); text-transform: uppercase; letter-spacing: 0.5px; }
 
@@ -135,20 +116,15 @@
     }
 
     .media-box {
-      background: #F9FBFB; border: 1.5px dashed #9EB0B2; border-radius: 10px;
-      padding: 12px; margin-top: 12px;
+      background: #F9FBFB; border: 1.5px dashed #9EB0B2; border-radius: 10px; padding: 12px; margin-top: 12px;
     }
-    .media-preview {
-      margin-top: 8px; font-size: 0.78rem; color: var(--dark);
-      display: flex; flex-wrap: wrap; gap: 6px;
-    }
+    .media-preview { margin-top: 8px; font-size: 0.78rem; color: var(--dark); display: flex; flex-wrap: wrap; gap: 6px; }
     .media-chip { background: #EAF0F0; border-radius: 6px; padding: 4px 8px; font-weight: 600; }
 
     .btn-submit {
       width: 100%; padding: 15px; background: var(--primary); color: #fff; border: none;
       border-radius: 10px; font-size: 1rem; font-weight: 800; text-transform: uppercase;
-      letter-spacing: 0.8px; cursor: pointer; margin-top: 10px;
-      box-shadow: 0 4px 12px rgba(232, 93, 4, 0.35);
+      letter-spacing: 0.8px; cursor: pointer; margin-top: 10px; box-shadow: 0 4px 12px rgba(232, 93, 4, 0.35);
     }
     .btn-submit:disabled { background: #9CA8A9; box-shadow: none; }
 
@@ -159,35 +135,61 @@
     .activo-item:hover { border-color: var(--primary); }
     .activo-meta small { color: #5C6B6C; display: block; font-size: 0.78rem; }
 
-    .report-table { width: 100%; border-collapse: collapse; font-size: 0.75rem; margin-top: 10px; table-layout: fixed; word-wrap: break-word; }
-    .report-table th, .report-table td { border: 1px solid #DCE4E5; padding: 5px; text-align: left; vertical-align: top; }
-    .report-table th { background: var(--dark); color: #fff; }
+    /* Listado aparte de personal (Operación de Oficina) */
+    .personal-toolbar { display: flex; gap: 8px; flex-wrap: wrap; margin-bottom: 10px; align-items: center; }
+    .personal-item {
+      border: 1px solid #DCE4E5; border-radius: 10px; padding: 10px 12px; margin-bottom: 8px;
+      display: flex; justify-content: space-between; align-items: center; gap: 12px; flex-wrap: wrap;
+      background: #FAFBFB;
+    }
+    .personal-item.sem-ROJO { border-left: 5px solid #DC2626; }
+    .personal-item.sem-AMARILLO { border-left: 5px solid #D97706; }
+    .personal-item.sem-VERDE { border-left: 5px solid #16A34A; }
+    .personal-info { flex: 1 1 260px; min-width: 220px; }
+    .personal-actions { display: flex; gap: 6px; flex-wrap: wrap; align-items: center; flex-shrink: 0; }
 
-    .monto-box {
-      background: #F4F6F6; border: 1px solid #CBD5D6; border-radius: 8px;
-      padding: 10px 12px; margin-top: 10px; font-size: 0.84rem; line-height: 1.5;
+    .btn-sem {
+      border: none; border-radius: 7px; padding: 6px 10px; font-size: 0.74rem; font-weight: 800;
+      cursor: pointer; color: #fff; white-space: nowrap;
     }
-    .report-head {
-      display: flex; justify-content: space-between; align-items: center; gap: 8px; flex-wrap: wrap;
+    .btn-rojo { background: #DC2626; }
+    .btn-amarillo { background: #D97706; color: #111827; }
+    .btn-verde { background: #16A34A; }
+
+    .pill-hon {
+      display: inline-block; border: 1px solid #CBD5D6; border-radius: 99px; padding: 5px 10px;
+      font-size: 0.72rem; font-weight: 800; cursor: pointer; background: #fff; white-space: nowrap;
     }
-    .btn-print-inline {
-      border: none; background: var(--dark); color: #fff; padding: 7px 12px;
-      border-radius: 8px; font-size: 0.78rem; font-weight: 700; cursor: pointer;
-    }
-    .btn-delete-row {
-      border: none; background: #9B1C1C; color: #fff; padding: 4px 8px;
-      border-radius: 6px; font-size: 0.72rem; font-weight: 700; cursor: pointer;
+    .pill-hon.CANCELADO { background: #DCFCE7; color: #166534; border-color: #86EFAC; }
+    .pill-hon.POR_CANCELAR { background: #FEF3C7; color: #92400E; border-color: #FCD34D; }
+
+    .badge-ausente {
+      display: inline-block; background: #FEF3C7; color: #92400E; border: 1px solid #F59E0B;
+      border-radius: 99px; padding: 2px 8px; font-size: 0.72rem; font-weight: 800; margin-left: 6px; white-space: nowrap;
     }
 
-    .toast {
-      display: none; background: var(--dark); color: #fff; padding: 14px;
-      border-radius: 10px; border-left: 5px solid var(--primary); margin-bottom: 14px; font-size: 0.9rem;
+    .report-table-wrap {
+      width: 100%; overflow-x: auto; -webkit-overflow-scrolling: touch; margin-top: 10px;
     }
+    .report-table {
+      width: 100%; min-width: 980px; border-collapse: collapse; font-size: 0.78rem; table-layout: auto;
+    }
+    .report-table th, .report-table td {
+      border: 1px solid #DCE4E5; padding: 7px 8px; text-align: left; vertical-align: top; overflow-wrap: anywhere;
+    }
+    .report-table th { background: var(--dark); color: #fff; white-space: nowrap; }
+
+    .action-stack { display: flex; flex-direction: column; gap: 5px; min-width: 82px; }
+    .monto-box { background: #F4F6F6; border: 1px solid #CBD5D6; border-radius: 8px; padding: 10px 12px; margin-top: 10px; font-size: 0.84rem; line-height: 1.5; }
+    .report-head { display: flex; justify-content: space-between; align-items: center; gap: 8px; flex-wrap: wrap; }
+    .btn-print-inline { border: none; background: var(--dark); color: #fff; padding: 7px 12px; border-radius: 8px; font-size: 0.78rem; font-weight: 700; cursor: pointer; }
+    .btn-delete-row { border: none; background: #9B1C1C; color: #fff; padding: 5px 8px; border-radius: 6px; font-size: 0.72rem; font-weight: 700; cursor: pointer; white-space: nowrap; width: 100%; }
+
+    .toast { display: none; background: var(--dark); color: #fff; padding: 14px; border-radius: 10px; border-left: 5px solid var(--primary); margin-bottom: 14px; font-size: 0.9rem; }
 
     footer {
-      max-width: 640px; margin: 24px auto 0; padding: 14px 18px;
-      background: var(--dark); color: #D8E2E3; border-top: 3px solid var(--primary);
-      border-radius: 10px; font-size: 0.78rem; line-height: 1.5; text-align: center;
+      margin: 24px auto 0; padding: 14px 18px; background: var(--dark); color: #D8E2E3;
+      border-top: 3px solid var(--primary); border-radius: 10px; font-size: 0.78rem; line-height: 1.5; text-align: center;
     }
     footer strong { color: #FFFFFF; }
     footer span { color: var(--primary); font-weight: 700; }
@@ -198,7 +200,7 @@
       body { background: #fff; padding: 0; }
       .container { max-width: 100%; width: 100%; margin: 0; padding: 0; }
       .card { box-shadow: none; border: 1px solid #CBD5D6; padding: 12px; background: #fff; }
-      .report-table { font-size: 0.68rem; }
+      .report-table { min-width: 0; font-size: 0.68rem; }
     }
   </style>
 </head>
@@ -212,7 +214,7 @@
     </div>
     <div class="brand">
       <strong>RIVERAS DEL DELTA C.A</strong>
-      <span>Control de Flota Fluvial & Terrestre</span>
+      <span>Control de Flota Fluvial & Terrestre · Oficina</span>
     </div>
   </div>
   <div class="header-badges">
@@ -228,7 +230,7 @@
 <div class="container">
   <div class="kpi-grid">
     <div class="kpi ruta">
-      <small>En Ruta</small>
+      <small>En Ruta / Pendientes</small>
       <strong id="kpiEnRuta">0</strong>
     </div>
     <div class="kpi">
@@ -245,6 +247,7 @@
 
   <div id="toast" class="toast"></div>
 
+  <!-- 1. ZARPE -->
   <div id="vistaZarpe">
     <form id="viajeForm">
       <div class="card">
@@ -255,7 +258,7 @@
         </select>
 
         <div id="ongExtraWrap" class="hidden">
-          <label for="ongOtra">Nombre de la nueva ONG (se guardará en el catálogo)</label>
+          <label for="ongOtra">Nombre de la nueva ONG</label>
           <input type="text" id="ongOtra" placeholder="Ej: Cruz Roja / Cáritas / ACNUR">
         </div>
 
@@ -265,6 +268,9 @@
           <div class="toggle-btn" id="btnTerrestre" onclick="setModalidad('TERRESTRE')">🚙 TERRESTRE</div>
         </div>
         <input type="hidden" id="modalidad" value="FLUVIAL">
+
+        <label for="fechaSalidaPrevista">Fecha Prevista / Validada de Salida (Opcional)</label>
+        <input type="date" id="fechaSalidaPrevista">
       </div>
 
       <div class="card">
@@ -331,9 +337,15 @@
       </div>
 
       <div class="card">
-        <h2>4. Cotización y Conversión BCV</h2>
+        <h2>4. Cotización, Conversión BCV y Honorarios</h2>
         <label for="montoUsd">Monto Acordado del Viaje (USD)</label>
         <input type="number" id="montoUsd" step="0.01" min="0" placeholder="Ej: 500.00" oninput="recalcularMontos()">
+
+        <label for="estadoHonorarios">Estado de Honorarios del Chofer / Logista</label>
+        <select id="estadoHonorarios">
+          <option value="POR_CANCELAR">POR CANCELAR</option>
+          <option value="CANCELADO">CANCELADO</option>
+        </select>
 
         <div class="monto-box">
           <div>Tasa BCV aplicada: <b id="lblTasaBcv">0.0000</b> Bs/USD <small id="lblFuenteTasa"></small></div>
@@ -345,9 +357,24 @@
     </form>
   </div>
 
+  <!-- 2. CERRAR + LISTADO APARTE DE PERSONAL -->
   <div id="vistaCierre" class="hidden">
     <div class="card">
-      <h2>Viajes En Ruta (Toque para seleccionar)</h2>
+      <h2>Listado de Personal (Fluvial y Terrestre — Operación de Oficina)</h2>
+      <div class="personal-toolbar">
+        <select id="filtroModalidadPersonal" onchange="renderPersonalList()" style="width:auto;padding:7px 10px;font-size:0.82rem;">
+          <option value="TODOS">Todos (Fluvial y Terrestre)</option>
+          <option value="FLUVIAL">Solo Fluvial</option>
+          <option value="TERRESTRE">Solo Terrestre</option>
+        </select>
+        <label for="fechaValidacionGlobal" style="margin:0;font-size:0.78rem;">Fecha salida (Amarillo):</label>
+        <input type="date" id="fechaValidacionGlobal" style="width:auto;padding:6px 8px;font-size:0.82rem;">
+      </div>
+      <div id="listaPersonal">Cargando personal...</div>
+    </div>
+
+    <div class="card">
+      <h2>Viajes En Ruta / Pendientes (Toque para seleccionar)</h2>
       <div id="listaActivos">Cargando viajes activos...</div>
     </div>
 
@@ -358,8 +385,14 @@
 
       <label for="estadoCierre">Estado de Cierre</label>
       <select id="estadoCierre">
-        <option value="COMPLETADO">COMPLETADO (Sin novedad)</option>
+        <option value="COMPLETADO">COMPLETADO (Regresó / Sin novedad)</option>
         <option value="INCIDENCIA">INCIDENCIA (Retraso / Novedad)</option>
+      </select>
+
+      <label for="estadoHonorariosCierre">Honorarios (Validable en cualquier momento)</label>
+      <select id="estadoHonorariosCierre">
+        <option value="POR_CANCELAR">POR CANCELAR</option>
+        <option value="CANCELADO">CANCELADO</option>
       </select>
 
       <label for="obsCierre">Observación de Llegada (Opcional)</label>
@@ -381,6 +414,7 @@
     </form>
   </div>
 
+  <!-- 3. REPORTES ONG -->
   <div id="vistaReporte" class="hidden">
     <div class="card">
       <h2>Consolidado por ONG (Auditoría)</h2>
@@ -409,19 +443,20 @@
       </div>
       <div id="fechaEmisionReporte" style="margin-top:4px;font-size:0.78rem;color:#5C6B6C;"></div>
       <div id="resumenReporte" style="margin-top:8px;font-size:0.84rem;color:#5C6B6C;">Seleccione mes y ONG para consultar.</div>
-      <div style="overflow-x:auto;">
+      <div class="report-table-wrap">
         <table class="report-table">
           <thead>
             <tr>
-              <th style="width:10%;">Folio / Fecha</th>
-              <th style="width:11%;">ONG / Mod.</th>
-              <th style="width:14%;">Unidad / Mat. / Placa</th>
-              <th style="width:15%;">Responsable / CI / Tel</th>
-              <th style="width:16%;">Origen → Destino</th>
-              <th style="width:11%;">Monto USD</th>
-              <th style="width:11%;">Tasa / Total Bs</th>
-              <th style="width:8%;">Estado</th>
-              <th class="no-print" style="width:10%;">Evid. / Acción</th>
+              <th>Folio / Fecha</th>
+              <th>ONG / Mod.</th>
+              <th>Unidad</th>
+              <th>Responsable</th>
+              <th>Origen → Destino</th>
+              <th>USD</th>
+              <th>Total Bs</th>
+              <th>Estado</th>
+              <th>Honorarios</th>
+              <th class="no-print">Evid. / Acción</th>
             </tr>
           </thead>
           <tbody id="tbodyReporte"></tbody>
@@ -439,7 +474,6 @@
 <script>
   const ApiClient = (() => {
     const isAppsScript = !!(window.google && window.google.script && window.google.script.run);
-
     function callAppsScript(method, args = []) {
       return new Promise((resolve, reject) => {
         const runner = window.google.script.run
@@ -448,59 +482,38 @@
         runner[method](...args);
       });
     }
-
-    async function callLocal(path, options = {}) {
-      const resp = await fetch(path, {
-        headers: { 'Content-Type': 'application/json' },
-        ...options
-      });
-      if (!resp.ok) {
-        throw new Error(`HTTP ${resp.status} en ${path}`);
-      }
-      return resp.json();
-    }
-
     return {
       modo: isAppsScript ? 'cloud' : 'local',
-      obtenerCatalogos: () => isAppsScript ? callAppsScript('obtenerCatalogos') : callLocal('/api/catalogos'),
-      obtenerTasaBCV: (forzarManual = false) => isAppsScript
-        ? callAppsScript('obtenerTasaBCV', [forzarManual])
-        : callLocal(`/api/tasa-bcv${forzarManual ? '?forzar=1' : ''}`),
-      guardarTasaManualBCV: (nuevaTasa) => isAppsScript
-        ? callAppsScript('guardarTasaManualBCV', [nuevaTasa])
-        : callLocal('/api/tasa-bcv', { method: 'POST', body: JSON.stringify({ tasa: nuevaTasa }) }),
-      obtenerResumenYActivos: () => isAppsScript ? callAppsScript('obtenerResumenYActivos') : callLocal('/api/estado'),
-      registrarViaje: (payload) => isAppsScript
-        ? callAppsScript('registrarViaje', [payload])
-        : callLocal('/api/zarpe', { method: 'POST', body: JSON.stringify(payload) }),
-      cerrarViaje: (payload) => isAppsScript
-        ? callAppsScript('cerrarViaje', [payload])
-        : callLocal('/api/cerrar', { method: 'POST', body: JSON.stringify(payload) }),
-      obtenerReporteONG: (mes, ong) => isAppsScript
-        ? callAppsScript('obtenerReporteONG', [mes, ong])
-        : callLocal(`/api/reportes?${new URLSearchParams({ mes: mes || '', ong: ong || 'TODAS' }).toString()}`),
-      eliminarViajePorFolio: (folio, borrarArchivosDrive) => isAppsScript
-        ? callAppsScript('eliminarViajePorFolio', [folio, borrarArchivosDrive])
-        : callLocal(`/api/viajes/${encodeURIComponent(folio)}?borrarArchivos=${borrarArchivosDrive ? '1' : '0'}`, { method: 'DELETE' })
+      obtenerCatalogos: () => callAppsScript('obtenerCatalogos'),
+      obtenerTasaBCV: (forzarManual = false) => callAppsScript('obtenerTasaBCV', [forzarManual]),
+      guardarTasaManualBCV: (nuevaTasa) => callAppsScript('guardarTasaManualBCV', [nuevaTasa]),
+      obtenerResumenYActivos: () => callAppsScript('obtenerResumenYActivos'),
+      registrarViaje: (payload) => callAppsScript('registrarViaje', [payload]),
+      cerrarViaje: (payload) => callAppsScript('cerrarViaje', [payload]),
+      actualizarEstadoOperativoPersonal: (payload) => callAppsScript('actualizarEstadoOperativoPersonal', [payload]),
+      actualizarHonorariosViaje: (payload) => callAppsScript('actualizarHonorariosViaje', [payload]),
+      obtenerReporteONG: (mes, ong) => callAppsScript('obtenerReporteONG', [mes, ong]),
+      eliminarViajePorFolio: (folio, borrarArchivosDrive) => callAppsScript('eliminarViajePorFolio', [folio, borrarArchivosDrive])
     };
   })();
 
   const LOGO_LOCAL_CANDIDATES = [
-    './assets/icon-512.png',
-    './assets/icon-192.png'
+    'https://riveradeltaapp-star.github.io/Riveras-del-Delta-App-Repo/assets/icon-512.png',
+    'https://riveradeltaapp-star.github.io/Riveras-del-Delta-App-Repo/assets/icon-192.png'
   ];
-
   const ONGS_BASE = ['UNICEF', 'IMC', 'FEDERACIÓN LUTERANA', 'WORLD VISION'];
   const MAX_VIDEO_BYTES = 20 * 1024 * 1024;
   const MAX_BASE64_CHARS = 3500000;
   const evidenciasListas = { salida: [], cierre: [] };
   let TASA_BCV_ACTUAL = 0;
+  let PERSONAL_CACHE = [];
 
   window.onload = async function() {
     const badgeModo = document.getElementById('badgeModo');
-    if (badgeModo) {
-      badgeModo.textContent = ApiClient.modo === 'local' ? '● LOCAL SQLITE' : '● STARLINK LIVE';
-    }
+    if (badgeModo) badgeModo.textContent = '● STARLINK LIVE';
+    const hoyISO = new Date().toISOString().slice(0, 10);
+    document.getElementById('fechaValidacionGlobal').value = hoyISO;
+
     aplicarLogo();
     setModalidad('FLUVIAL');
     capturarGPS('gps');
@@ -509,9 +522,7 @@
     try {
       const cat = await ApiClient.obtenerCatalogos();
       cargarCatalogos(cat);
-    } catch (err) {
-      console.error(err);
-    }
+    } catch (err) { console.error(err); }
     await refrescarEstadoFlota();
   };
 
@@ -541,9 +552,7 @@
       document.getElementById('lblTasaBcv').textContent = TASA_BCV_ACTUAL.toFixed(4);
       document.getElementById('lblFuenteTasa').textContent = `(${res.fuente})`;
       recalcularMontos();
-    } catch (err) {
-      console.error(err);
-    }
+    } catch (err) { console.error(err); }
   }
 
   async function editarTasaManual() {
@@ -551,23 +560,18 @@
     if (entrada === null) return;
     const val = Number(String(entrada).replace(',', '.'));
     if (!val || val <= 0) { alert('Tasa inválida.'); return; }
-    try {
-      const res = await ApiClient.guardarTasaManualBCV(val);
-      if (!res || !res.ok) { alert((res && res.mensaje) || 'Error al guardar tasa'); return; }
-      TASA_BCV_ACTUAL = Number(res.tasa) || 0;
-      document.getElementById('visorTasa').textContent = `💵 BCV: ${TASA_BCV_ACTUAL.toFixed(2)} Bs`;
-      document.getElementById('lblTasaBcv').textContent = TASA_BCV_ACTUAL.toFixed(4);
-      document.getElementById('lblFuenteTasa').textContent = `(${res.fuente})`;
-      recalcularMontos();
-    } catch (err) {
-      alert(err.message || 'Error al guardar tasa');
-    }
+    const res = await ApiClient.guardarTasaManualBCV(val);
+    if (!res || !res.ok) { alert((res && res.mensaje) || 'Error al guardar tasa'); return; }
+    TASA_BCV_ACTUAL = Number(res.tasa) || 0;
+    document.getElementById('visorTasa').textContent = `💵 BCV: ${TASA_BCV_ACTUAL.toFixed(2)} Bs`;
+    document.getElementById('lblTasaBcv').textContent = TASA_BCV_ACTUAL.toFixed(4);
+    document.getElementById('lblFuenteTasa').textContent = `(${res.fuente})`;
+    recalcularMontos();
   }
 
   function recalcularMontos() {
     const totalUsd = Number(document.getElementById('montoUsd').value) || 0;
-    const totalBs = totalUsd * TASA_BCV_ACTUAL;
-    document.getElementById('lblTotalBs').textContent = fmtBs(totalBs);
+    document.getElementById('lblTotalBs').textContent = fmtBs(totalUsd * TASA_BCV_ACTUAL);
   }
 
   async function prepararEvidencias(tipo) {
@@ -575,13 +579,9 @@
     const preview = document.getElementById(tipo === 'salida' ? 'previewSalida' : 'previewCierre');
     const files = Array.from(input.files || []);
     const procesados = [];
-
     for (const file of files) {
       if (file.type.startsWith('video/')) {
-        if (file.size > MAX_VIDEO_BYTES) {
-          alert(`El video "${file.name}" supera 20 MB. Grabe un clip más corto o baje resolución.`);
-          continue;
-        }
+        if (file.size > MAX_VIDEO_BYTES) { alert(`El video "${file.name}" supera 20 MB.`); continue; }
         const base64 = await leerArchivoBase64(file);
         if (!base64 || base64.length > MAX_BASE64_CHARS) continue;
         procesados.push({ nombre: file.name, mimeType: file.type, base64 });
@@ -590,7 +590,6 @@
         if (comprimida.base64) procesados.push(comprimida);
       }
     }
-
     evidenciasListas[tipo] = procesados;
     preview.innerHTML = procesados.map(p => `<span class="media-chip">📎 ${p.nombre}</span>`).join('');
   }
@@ -598,10 +597,7 @@
   function leerArchivoBase64(file) {
     return new Promise((resolve, reject) => {
       const reader = new FileReader();
-      reader.onload = () => {
-        const parts = String(reader.result || '').split(',');
-        resolve(parts.length > 1 ? parts[1] : '');
-      };
+      reader.onload = () => resolve((String(reader.result || '').split(',')[1]) || '');
       reader.onerror = reject;
       reader.readAsDataURL(file);
     });
@@ -622,8 +618,7 @@
         canvas.width = w; canvas.height = h;
         canvas.getContext('2d').drawImage(img, 0, 0, w, h);
         const dataUrl = canvas.toDataURL('image/jpeg', calidad);
-        const parts = String(dataUrl || '').split(',');
-        resolve({ nombre: file.name.replace(/\.[^.]+$/, '.jpg'), mimeType: 'image/jpeg', base64: parts.length > 1 ? parts[1] : '' });
+        resolve({ nombre: file.name.replace(/\.[^.]+$/, '.jpg'), mimeType: 'image/jpeg', base64: (String(dataUrl || '').split(',')[1]) || '' });
       };
       img.onerror = reject;
       img.src = url;
@@ -661,6 +656,75 @@
     selDestino.value = [...selDestino.options].some(o => o.value === actual) ? actual : 'TODAS';
   }
 
+  function renderPersonalList() {
+    const filtroMod = document.getElementById('filtroModalidadPersonal').value;
+    const cont = document.getElementById('listaPersonal');
+    const lista = (PERSONAL_CACHE || []).filter(p => filtroMod === 'TODOS' || p.modalidad === filtroMod);
+    if (!lista.length) {
+      cont.innerHTML = '<small style="color:#5C6B6C;">Sin personal registrado en este filtro.</small>';
+      return;
+    }
+
+    cont.innerHTML = lista.map(p => {
+      const sem = p.estadoSemaforo || 'VERDE';
+      const hon = p.estadoHonorarios || 'POR_CANCELAR';
+      const ausenteBadge = sem === 'AMARILLO'
+        ? `<span class="badge-ausente">${p.diasAusentes || 1}d ausente</span>`
+        : '';
+      const nombreEnc = encodeURIComponent(p.nombre || '');
+      const folioEnc = encodeURIComponent(p.folio || '');
+      return `
+        <div class="personal-item sem-${sem}">
+          <div class="personal-info">
+            <strong>${p.nombre}</strong> <small>(${p.modalidad})</small> ${ausenteBadge}
+            <div style="font-size:0.78rem;color:#5C6B6C;">
+              ${p.folio ? `Folio: <b>${p.folio}</b>` : 'Sin folio activo'} ${p.destino ? `· Destino: ${p.destino}` : ''}
+            </div>
+          </div>
+          <div class="personal-actions">
+            <button type="button" class="btn-sem btn-rojo" onclick="cambiarSemaforoPersonal('${nombreEnc}','${folioEnc}','ROJO')">Espera</button>
+            <button type="button" class="btn-sem btn-amarillo" onclick="cambiarSemaforoPersonal('${nombreEnc}','${folioEnc}','AMARILLO')">Validar Salida</button>
+            <button type="button" class="btn-sem btn-verde" onclick="cambiarSemaforoPersonal('${nombreEnc}','${folioEnc}','VERDE')">Regresó</button>
+            <button type="button" class="pill-hon ${hon}" onclick="alternarHonorarios('${folioEnc}','${nombreEnc}','${hon}')">${hon}</button>
+          </div>
+        </div>
+      `;
+    }).join('');
+  }
+
+  async function cambiarSemaforoPersonal(nombreEnc, folioEnc, accion) {
+    const nombre = decodeURIComponent(nombreEnc);
+    const folio = decodeURIComponent(folioEnc);
+    const fechaSalida = document.getElementById('fechaValidacionGlobal').value;
+    try {
+      await ApiClient.actualizarEstadoOperativoPersonal({ nombre, folio, accion, fechaSalida });
+      mostrarToast(`<strong>🚦 Estado actualizado</strong><br>${nombre} → <b>${accion}</b>`);
+      await refrescarEstadoFlota();
+    } catch (err) {
+      mostrarToast(`<strong>❌ Error al actualizar estado</strong><br>${err.message}`);
+    }
+  }
+
+  async function alternarHonorarios(folioEnc, nombreEnc, actual) {
+    const folio = decodeURIComponent(folioEnc);
+    const nombre = decodeURIComponent(nombreEnc);
+    const nuevo = actual === 'CANCELADO' ? 'POR_CANCELAR' : 'CANCELADO';
+    try {
+      const res = await ApiClient.actualizarHonorariosViaje({ folio, nombre, estadoHonorarios: nuevo });
+      if (!res || !res.ok) {
+        mostrarToast(`<strong>⚠️ ${(res && res.mensaje) || 'No se pudo actualizar honorarios.'}</strong>`);
+        return;
+      }
+      mostrarToast(`<strong>💵 Honorarios actualizados</strong><br>${folio || nombre} → <b>${nuevo}</b>`);
+      await refrescarEstadoFlota();
+      if (!document.getElementById('vistaReporte').classList.contains('hidden')) {
+        await cargarReporte();
+      }
+    } catch (err) {
+      mostrarToast(`<strong>❌ Error en honorarios</strong><br>${err.message}`);
+    }
+  }
+
   async function cargarReporte() {
     const mes = document.getElementById('filtroMes').value;
     const ong = document.getElementById('filtroOng').value;
@@ -675,26 +739,32 @@
         `Total USD: <b>$${Number(res.totalUsd || 0).toFixed(2)}</b> · Total Bs: <b>${fmtBs(res.totalBs)}</b>`;
       const tbody = document.getElementById('tbodyReporte');
       if (!res.filas.length) {
-        tbody.innerHTML = '<tr><td colspan="9">Sin registros para el filtro seleccionado.</td></tr>';
+        tbody.innerHTML = '<tr><td colspan="10">Sin registros para el filtro seleccionado.</td></tr>';
         return;
       }
       tbody.innerHTML = res.filas.map(f => {
+        const hon = f.estadoHonorarios || 'POR_CANCELAR';
         const linksHtml = (f.evidencias || '')
           .split('|').map(u => u.trim()).filter(Boolean)
-          .map((u, i) => `<a href="${u}" target="_blank" rel="noopener">Ev.${i + 1}</a>`).join(' ') || 'Sin evid.';
+          .map((u, i) => `<a href="${u}" target="_blank" rel="noopener">Ev.${i + 1}</a>`).join(' · ') || '<small style="color:#5C6B6C;">Sin evid.</small>';
         return `
           <tr>
             <td><b>${f.folio}</b><br><small>${f.fecha}</small></td>
             <td><b>${f.ong}</b><br><small>${f.modalidad}</small></td>
             <td>${f.unidad || '-'}</td>
             <td>${f.responsable}<br><small>${f.cedula || ''} ${f.telefono || ''}</small></td>
-            <td><b>Destino: ${f.destino || '-'}</b><br><small>Origen: ${f.origen || '-'}</small><br><small>${f.pax}</small></td>
+            <td><b>Destino: ${f.destino || '-'}</b><br><small>Origen: ${f.origen || '-'}</small></td>
             <td><b>$${Number(f.montoUsd || 0).toFixed(2)}</b></td>
-            <td><small>Tasa: ${Number(f.tasaBcv || 0).toFixed(2)}</small><br><b>${fmtBs(f.totalBs)}</b></td>
+            <td><b>${fmtBs(f.totalBs)}</b></td>
             <td>${f.estado}</td>
+            <td>
+              <button type="button" class="pill-hon ${hon}" onclick="alternarHonorarios('${encodeURIComponent(f.folio)}','${encodeURIComponent(f.responsable)}','${hon}')">${hon}</button>
+            </td>
             <td class="no-print">
-              <div>${linksHtml}</div>
-              <button type="button" class="btn-delete-row" style="margin-top:4px;" onclick="confirmarEliminarFolio('${f.folio}')">Borrar</button>
+              <div class="action-stack">
+                <div>${linksHtml}</div>
+                <button type="button" class="btn-delete-row" onclick="confirmarEliminarFolio('${f.folio}')">Borrar</button>
+              </div>
             </td>
           </tr>
         `;
@@ -705,19 +775,12 @@
   }
 
   async function confirmarEliminarFolio(folio) {
-    if (!folio) return;
-    if (!confirm(`¿Seguro que deseas eliminar el registro ${folio}?`)) return;
-    const borrarEvid = confirm(ApiClient.modo === 'local'
-      ? `¿Eliminar también del disco local las evidencias de ${folio}?`
-      : `¿Enviar a papelera de Drive las evidencias de ${folio}?`);
-    try {
-      const res = await ApiClient.eliminarViajePorFolio(folio, borrarEvid);
-      mostrarToast(res && res.ok ? `<strong>🗑️ ${res.mensaje}</strong>` : `<strong>⚠️ ${(res && res.mensaje) || 'Error'}</strong>`);
-      await refrescarEstadoFlota();
-      await cargarReporte();
-    } catch (err) {
-      mostrarToast(`<strong>❌ Error al eliminar</strong><br>${err.message}`);
-    }
+    if (!folio || !confirm(`¿Seguro que deseas eliminar el registro ${folio}?`)) return;
+    const borrarEvid = confirm(`¿Enviar a papelera de Drive las evidencias de ${folio}?`);
+    const res = await ApiClient.eliminarViajePorFolio(folio, borrarEvid);
+    mostrarToast(res && res.ok ? `<strong>🗑️ ${res.mensaje}</strong>` : `<strong>⚠️ ${(res && res.mensaje) || 'Error'}</strong>`);
+    await refrescarEstadoFlota();
+    await cargarReporte();
   }
 
   async function refrescarEstadoFlota() {
@@ -725,6 +788,9 @@
       const data = await ApiClient.obtenerResumenYActivos();
       document.getElementById('kpiEnRuta').textContent = data.enRutaCount || 0;
       document.getElementById('kpiCerrados').textContent = data.completadosCount || 0;
+      PERSONAL_CACHE = data.personal || [];
+      renderPersonalList();
+
       const cont = document.getElementById('listaActivos');
       const activos = data.activos || [];
       if (!activos.length) {
@@ -732,11 +798,11 @@
         return;
       }
       cont.innerHTML = activos.map(a => `
-        <div class="activo-item" onclick="seleccionarFolio('${a.folio}')">
+        <div class="activo-item" onclick="seleccionarFolio('${a.folio}','${a.estadoHonorarios || 'POR_CANCELAR'}')">
           <div class="activo-meta">
             <strong>${a.folio} · ${a.ong}</strong>
             <small>${a.modalidad} | ${a.unidad}${a.placa ? ' (' + a.placa + ')' : ''} → ${a.destino}</small>
-            <small>Resp: ${a.responsable}</small>
+            <small>Resp: ${a.responsable} · Estado: ${a.estado} · Honorarios: ${a.estadoHonorarios || 'POR_CANCELAR'}</small>
           </div>
           <span style="color:var(--primary);font-weight:800;font-size:0.8rem;">Cerrar</span>
         </div>
@@ -744,8 +810,9 @@
     } catch (err) { console.error(err); }
   }
 
-  function seleccionarFolio(folio) {
+  function seleccionarFolio(folio, honorarios) {
     document.getElementById('folioCierre').value = folio;
+    if (honorarios) document.getElementById('estadoHonorariosCierre').value = honorarios;
     document.getElementById('folioCierre').scrollIntoView({ behavior: 'smooth' });
   }
 
@@ -812,12 +879,10 @@
     const modalidad = document.getElementById('modalidad').value;
     const placa = document.getElementById('placaVehiculo').value.trim().toUpperCase();
     if (modalidad === 'TERRESTRE' && !validarPlacaVE(placa)) {
-      alert('Ingrese una placa venezolana válida con letras y números (ej: AB123CD o ABC-12D).');
+      alert('Ingrese una placa venezolana válida con letras y números.');
       return;
     }
-
     const btn = document.getElementById('btnEnviar');
-    const textoOriginal = 'Registrar Zarpe / Salida';
     btn.disabled = true;
     btn.textContent = 'Subiendo evidencias y guardando...';
 
@@ -826,6 +891,7 @@
       ong: document.getElementById('ong').value,
       ongOtra: document.getElementById('ongOtra').value,
       modalidad,
+      fechaSalidaPrevista: document.getElementById('fechaSalidaPrevista').value,
       nombreLancha: document.getElementById('nombreLancha').value,
       matriculaLancha: document.getElementById('matriculaLancha').value.trim().toUpperCase(),
       nombreLogista: document.getElementById('nombreLogista').value,
@@ -842,42 +908,42 @@
       evidencias: evidenciasListas.salida,
       montoUsd,
       tasaBcv: TASA_BCV_ACTUAL,
-      totalBs: Number((montoUsd * TASA_BCV_ACTUAL).toFixed(2))
+      totalBs: Number((montoUsd * TASA_BCV_ACTUAL).toFixed(2)),
+      estadoHonorarios: document.getElementById('estadoHonorarios').value
     };
 
     try {
       const res = await ApiClient.registrarViaje(payload);
       if (!res || !res.ok) {
-        mostrarToast(`<strong>⚠️ No se pudo registrar</strong><br>${(res && res.mensaje) || 'Respuesta vacía.'}`);
+        mostrarToast(`<strong>⚠️ ${(res && res.mensaje) || 'No se pudo registrar.'}</strong>`);
       } else {
-        mostrarToast(`<strong>✅ Zarpe registrado</strong><br>Folio: <b>${res.folio}</b> · Evidencias: <b>${res.evidenciasSubidas || 0}</b><br>Hora servidor: ${res.hora}`);
+        mostrarToast(`<strong>✅ Zarpe registrado</strong><br>Folio: <b>${res.folio}</b> · Hora: ${res.hora}`);
         document.getElementById('viajeForm').reset();
         evidenciasListas.salida = [];
         document.getElementById('previewSalida').innerHTML = '';
         recalcularMontos();
         setModalidad('FLUVIAL');
         toggleONGExtra();
-        capturarGPS('gps');
         await refrescarEstadoFlota();
       }
     } catch (err) {
       mostrarToast(`<strong>❌ Error al guardar</strong><br>${err.message}`);
     } finally {
       btn.disabled = false;
-      btn.textContent = textoOriginal;
+      btn.textContent = 'Registrar Zarpe / Salida';
     }
   });
 
   document.getElementById('cierreForm').addEventListener('submit', async function(e) {
     e.preventDefault();
     const btn = document.getElementById('btnCerrar');
-    const textoOriginal = 'Confirmar Llegada / Cerrar Folio';
     btn.disabled = true;
     btn.textContent = 'Subiendo evidencias y cerrando...';
 
     const payload = {
       folio: document.getElementById('folioCierre').value.trim().toUpperCase(),
       estado: document.getElementById('estadoCierre').value,
+      estadoHonorarios: document.getElementById('estadoHonorariosCierre').value,
       obsCierre: document.getElementById('obsCierre').value,
       gps: document.getElementById('gpsCierre').value,
       evidencias: evidenciasListas.cierre
@@ -888,18 +954,17 @@
       if (!res || !res.ok) {
         mostrarToast(`<strong>⚠️ ${(res && res.mensaje) || 'No se pudo cerrar el folio.'}</strong>`);
       } else {
-        mostrarToast(`<strong>🏁 Viaje ${res.estado}</strong><br>Folio: <b>${res.folio}</b> · Evidencias cierre: <b>${res.evidenciasSubidas || 0}</b><br>Llegada servidor: ${res.hora}`);
+        mostrarToast(`<strong>🏁 Viaje ${res.estado}</strong><br>Folio: <b>${res.folio}</b> · Llegada: ${res.hora}`);
         document.getElementById('cierreForm').reset();
         evidenciasListas.cierre = [];
         document.getElementById('previewCierre').innerHTML = '';
-        capturarGPS('gpsCierre');
         await refrescarEstadoFlota();
       }
     } catch (err) {
       mostrarToast(`<strong>❌ Error al cerrar</strong><br>${err.message}`);
     } finally {
       btn.disabled = false;
-      btn.textContent = textoOriginal;
+      btn.textContent = 'Confirmar Llegada / Cerrar Folio';
     }
   });
 </script>
