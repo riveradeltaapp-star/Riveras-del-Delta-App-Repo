@@ -2,29 +2,35 @@
 <html lang="es">
 <head>
   <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, user-scalable=no, viewport-fit=cover">
-  <meta name="theme-color" content="#022326">
-  <title>Riveras del Delta C.A. - App</title>
-  <link rel="manifest" href="./manifest.json">
+  <meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, user-scalable=no">
+  <title>Riveras del Delta C.A. | Control de Flota</title>
   <link rel="icon" type="image/png" sizes="192x192" href="./assets/icon-192.png">
+  <link rel="icon" type="image/png" sizes="512x512" href="./assets/icon-512.png">
   <link rel="apple-touch-icon" href="./assets/icon-192.png">
   <style>
-    * { box-sizing: border-box; margin: 0; padding: 0; }
-    html, body { width: 100%; height: 100%; background: #022326; overflow: hidden; font-family: system-ui, -apple-system, sans-serif; }
-    iframe { width: 100%; height: 100%; border: 0; display: block; background: #F4F6F6; }
+    * { box-sizing: border-box; }
+    html, body {
+      margin: 0;
+      padding: 0;
+      width: 100%;
+      height: 100%;
+      background: #022326;
+      overflow: hidden;
+    }
+    iframe {
+      width: 100%;
+      height: 100%;
+      border: 0;
+      display: block;
+    }
   </style>
 </head>
 <body>
   <iframe
-    src="https://script.google.com/macros/s/AKfycbzswfCRJHC7SfS_JDKXdEW87YcnZDKiuuVhmSJvNbRQ17C2KNySzNfuq-AM_kOPwe-h/exec"
-    allow="geolocation *; camera *; microphone *"
-    referrerpolicy="no-referrer-when-downgrade"></iframe>
-  <script>
-    if ('serviceWorker' in navigator) {
-      window.addEventListener('load', () => {
-        navigator.serviceWorker.register('./sw.js').catch(() => {});
-      });
-    }
-  </script>
+    src="https://script.google.com/macros/s/AKfycbyUl0HztR7H1gWOEgZADdBFQYw9qEve5N32F0v8jkCa-8ug2UXWF5jx2gwP9HqxXOLU/exec"
+    allow="geolocation; camera; microphone; clipboard-write"
+    referrerpolicy="no-referrer-when-downgrade"
+    title="Riveras del Delta C.A. - Control de Flota">
+  </iframe>
 </body>
 </html>
